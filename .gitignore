@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# uv / Python
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ruff
+.ruff_cache/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Raw and generated data
+data/00-raw/*
+!data/00-raw/.gitkeep
+
+data/01-interim/*
+!data/01-interim/.gitkeep
+
+data/02-curated/*
+!data/02-curated/.gitkeep
+
+data/03-feature-store/*
+!data/03-feature-store/.gitkeep
+
+# Generated reports
+reports/figures/*
+!reports/figures/.gitkeep
+
+reports/tables/*
+!reports/tables/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Models / artifacts
+models/
+artifacts/
+
+# Credentials / secrets
+*.pem
+*.key
+credentials.*
+secrets.*
